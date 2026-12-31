@@ -2,12 +2,12 @@
   "model": "P5",
   "version": "V2",
   "status": "FROZEN",
-  "generated_at": "2026-12-31T16:16:06.749697+00:00",
-  "snapshot_at": "2026-12-31T16:15:46Z",
+  "generated_at": "2026-12-31T16:30:58.970176+00:00",
+  "snapshot_at": "2026-12-31T16:30:45Z",
   "data_health": {
-    "snapshot_age_seconds": 20.18,
-    "orderbook_history_rows": 9206,
-    "historical_rows_used": 9205,
+    "snapshot_age_seconds": 13.37,
+    "orderbook_history_rows": 9207,
+    "historical_rows_used": 9206,
     "healthy": true
   },
   "spec": {
@@ -29,7 +29,7 @@
       "state": "DEMAND_BIAS",
       "actionable_transition": false,
       "imbalance": {
-        "value": 0.7755566730030695,
+        "value": 0.6850314735700185,
         "state": "DEMAND",
         "threshold": 0.3
       },
@@ -49,11 +49,11 @@
         "materiality": null,
         "class": null,
         "distance": null,
-        "persistence": 2,
-        "persistence_status": "CANDIDATE",
+        "persistence": 0,
+        "persistence_status": "OBSERVATION",
         "migration": false,
         "displacement": null,
-        "resolution": true
+        "resolution": false
       },
       "prediction_horizon": {
         "snapshots": 3,
@@ -63,19 +63,19 @@
         "bid_migration": false,
         "ask_migration": false,
         "bid_resolution": false,
-        "ask_resolution": true,
+        "ask_resolution": false,
         "bid_persistence_confirmed": false,
         "ask_persistence_confirmed": false
       },
       "data": {
-        "historical_snapshots": 9205
+        "historical_snapshots": 9206
       }
     },
     "FET": {
       "state": "NEUTRAL",
       "actionable_transition": false,
       "imbalance": {
-        "value": -0.08396476737819178,
+        "value": 0.12980699874904292,
         "state": "NEUTRAL",
         "threshold": 0.3
       },
@@ -114,22 +114,22 @@
         "ask_persistence_confirmed": false
       },
       "data": {
-        "historical_snapshots": 9205
+        "historical_snapshots": 9206
       }
     },
     "KITE": {
-      "state": "WEAKENING",
+      "state": "SUPPLY_BIAS",
       "actionable_transition": false,
       "imbalance": {
-        "value": -0.04037251735715562,
-        "state": "NEUTRAL",
+        "value": -0.7841414813848716,
+        "state": "SUPPLY",
         "threshold": 0.3
       },
       "bid_wall": {
-        "price": null,
-        "materiality": null,
-        "class": null,
-        "distance": null,
+        "price": 3.386,
+        "materiality": 0.6593057109180493,
+        "class": "MATERIAL",
+        "distance": 0.002797820644971304,
         "persistence": 0,
         "persistence_status": "OBSERVATION",
         "migration": false,
@@ -141,56 +141,10 @@
         "materiality": null,
         "class": null,
         "distance": null,
-        "persistence": 4,
-        "persistence_status": "CONFIRMED",
+        "persistence": 0,
+        "persistence_status": "OBSERVATION",
         "migration": false,
         "displacement": null,
-        "resolution": true
-      },
-      "prediction_horizon": {
-        "snapshots": 3,
-        "minutes": 45
-      },
-      "evidence": {
-        "bid_migration": false,
-        "ask_migration": false,
-        "bid_resolution": false,
-        "ask_resolution": true,
-        "bid_persistence_confirmed": false,
-        "ask_persistence_confirmed": true
-      },
-      "data": {
-        "historical_snapshots": 9205
-      }
-    },
-    "ATH": {
-      "state": "WEAKENING",
-      "actionable_transition": false,
-      "imbalance": {
-        "value": -0.03089441464444743,
-        "state": "NEUTRAL",
-        "threshold": 0.3
-      },
-      "bid_wall": {
-        "price": 0.1385,
-        "materiality": 0.9356998530852556,
-        "class": "DOMINANT",
-        "distance": 0.003597122302158276,
-        "persistence": 2,
-        "persistence_status": "CANDIDATE",
-        "migration": false,
-        "displacement": 0.0,
-        "resolution": false
-      },
-      "ask_wall": {
-        "price": 0.1395,
-        "materiality": 0.8859477043699328,
-        "class": "DOMINANT",
-        "distance": 0.003597122302158276,
-        "persistence": 2,
-        "persistence_status": "CANDIDATE",
-        "migration": false,
-        "displacement": 0.002145922746781078,
         "resolution": false
       },
       "prediction_horizon": {
@@ -206,7 +160,53 @@
         "ask_persistence_confirmed": false
       },
       "data": {
-        "historical_snapshots": 9198
+        "historical_snapshots": 9206
+      }
+    },
+    "ATH": {
+      "state": "TRANSITION_WATCH",
+      "actionable_transition": false,
+      "imbalance": {
+        "value": 0.20614732523829035,
+        "state": "NEUTRAL",
+        "threshold": 0.3
+      },
+      "bid_wall": {
+        "price": 0.1371,
+        "materiality": 0.939373625226771,
+        "class": "DOMINANT",
+        "distance": 0.004357298474945457,
+        "persistence": 3,
+        "persistence_status": "CONFIRMED",
+        "migration": true,
+        "displacement": 0.010108303249097561,
+        "resolution": false
+      },
+      "ask_wall": {
+        "price": 0.1382,
+        "materiality": 1.0,
+        "class": "DOMINANT",
+        "distance": 0.003631082062454615,
+        "persistence": 3,
+        "persistence_status": "CONFIRMED",
+        "migration": true,
+        "displacement": 0.009318996415770777,
+        "resolution": false
+      },
+      "prediction_horizon": {
+        "snapshots": 3,
+        "minutes": 45
+      },
+      "evidence": {
+        "bid_migration": true,
+        "ask_migration": true,
+        "bid_resolution": false,
+        "ask_resolution": false,
+        "bid_persistence_confirmed": true,
+        "ask_persistence_confirmed": true
+      },
+      "data": {
+        "historical_snapshots": 9199
       }
     }
   }
